@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results retried="1" ignored="0" total="6" passed="4" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-12T16:44:29 IST" name="Suite" finished-at="2026-04-12T16:46:02 IST" duration-ms="92824">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidationsTest.LoginErrorvalidation()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidationsTest@5f0fd5a0]" name="LoginErrorvalidation" class="rahulshettyacademy.Tests.ErrorValidationsTest"/>
+      </group> <!-- ErrorHandling -->
+      <group name="Purchase">
+        <method signature="submitordertest.submitOrder(java.util.HashMap)[pri:0, instance:rahulshettyacademy.Tests.submitordertest@3214ee6]" name="submitOrder" class="rahulshettyacademy.Tests.submitordertest"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2026-04-12T16:44:29 IST" name="Submit Order test" finished-at="2026-04-12T16:45:27 IST" duration-ms="57405">
+      <class name="rahulshettyacademy.Tests.submitordertest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.Tests.submitordertest@3214ee6]" started-at="2026-04-12T16:44:29 IST" name="launchApplication" finished-at="2026-04-12T16:44:36 IST" duration-ms="6235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:rahulshettyacademy.Tests.submitordertest@3214ee6]" started-at="2026-04-12T16:44:36 IST" name="submitOrder" data-provider="getData" finished-at="2026-04-12T16:44:53 IST" duration-ms="17570" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Phoneb00k@, email=nikulparmar666@gmail.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:rahulshettyacademy.Tests.submitordertest@3214ee6]" started-at="2026-04-12T16:44:53 IST" name="teardown" finished-at="2026-04-12T16:44:54 IST" duration-ms="376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.Tests.submitordertest@3214ee6]" started-at="2026-04-12T16:44:54 IST" name="launchApplication" finished-at="2026-04-12T16:45:00 IST" duration-ms="6410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:rahulshettyacademy.Tests.submitordertest@3214ee6]" started-at="2026-04-12T16:45:00 IST" name="submitOrder" data-provider="getData" finished-at="2026-04-12T16:45:17 IST" duration-ms="16710" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Phone@123, email=nik@gmail.com, productName=ADIDAS ORIGINAL}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:rahulshettyacademy.Tests.submitordertest@3214ee6]" started-at="2026-04-12T16:45:17 IST" name="teardown" finished-at="2026-04-12T16:45:17 IST" duration-ms="341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.Tests.submitordertest@3214ee6]" started-at="2026-04-12T16:45:17 IST" name="launchApplication" finished-at="2026-04-12T16:45:25 IST" duration-ms="8374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="orderHistoryTest()[pri:0, instance:rahulshettyacademy.Tests.submitordertest@3214ee6]" started-at="2026-04-12T16:45:25 IST" name="orderHistoryTest" finished-at="2026-04-12T16:45:26 IST" depends-on-methods="rahulshettyacademy.Tests.submitordertest.submitOrder" duration-ms="912" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderHistoryTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:rahulshettyacademy.Tests.submitordertest@3214ee6]" started-at="2026-04-12T16:45:26 IST" name="teardown" finished-at="2026-04-12T16:45:27 IST" duration-ms="283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- rahulshettyacademy.Tests.submitordertest -->
+    </test> <!-- Submit Order test -->
+    <test started-at="2026-04-12T16:45:27 IST" name="Error Validation Test" finished-at="2026-04-12T16:46:02 IST" duration-ms="35162">
+      <class name="rahulshettyacademy.Tests.ErrorValidationsTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidationsTest@5f0fd5a0]" started-at="2026-04-12T16:45:27 IST" name="launchApplication" finished-at="2026-04-12T16:45:33 IST" duration-ms="5695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method retried="true" signature="LoginErrorvalidation()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidationsTest@5f0fd5a0]" started-at="2026-04-12T16:45:33 IST" name="LoginErrorvalidation" finished-at="2026-04-12T16:45:33 IST" duration-ms="623" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Incorrect email or password.] but found [Incorrect email  password.]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Incorrect email or password.] but found [Incorrect email  password.]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at rahulshettyacademy.Tests.ErrorValidationsTest.LoginErrorvalidation(ErrorValidationsTest.java:25)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginErrorvalidation -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidationsTest@5f0fd5a0]" started-at="2026-04-12T16:45:33 IST" name="teardown" finished-at="2026-04-12T16:45:34 IST" duration-ms="263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidationsTest@5f0fd5a0]" started-at="2026-04-12T16:45:34 IST" name="launchApplication" finished-at="2026-04-12T16:45:39 IST" duration-ms="5946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="LoginErrorvalidation()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidationsTest@5f0fd5a0]" started-at="2026-04-12T16:45:39 IST" name="LoginErrorvalidation" finished-at="2026-04-12T16:45:41 IST" duration-ms="1138" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Incorrect email or password.] but found [Incorrect email  password.]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Incorrect email or password.] but found [Incorrect email  password.]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at rahulshettyacademy.Tests.ErrorValidationsTest.LoginErrorvalidation(ErrorValidationsTest.java:25)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:280)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginErrorvalidation -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidationsTest@5f0fd5a0]" started-at="2026-04-12T16:45:41 IST" name="teardown" finished-at="2026-04-12T16:45:41 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidationsTest@5f0fd5a0]" started-at="2026-04-12T16:45:41 IST" name="launchApplication" finished-at="2026-04-12T16:45:47 IST" duration-ms="5911" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="productErrorvalidaton()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidationsTest@5f0fd5a0]" started-at="2026-04-12T16:45:47 IST" name="productErrorvalidaton" finished-at="2026-04-12T16:46:02 IST" duration-ms="14619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productErrorvalidaton -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:rahulshettyacademy.Tests.ErrorValidationsTest@5f0fd5a0]" started-at="2026-04-12T16:46:02 IST" name="teardown" finished-at="2026-04-12T16:46:02 IST" duration-ms="340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- rahulshettyacademy.Tests.ErrorValidationsTest -->
+    </test> <!-- Error Validation Test -->
+  </suite> <!-- Suite -->
+</testng-results>
